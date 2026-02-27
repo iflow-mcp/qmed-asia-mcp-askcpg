@@ -1,5 +1,5 @@
 [project]
-name = "mcp-askcpg"
+name = "iflow-mcp_qmed-asia-mcp-askcpg"
 version = "0.1.5"
 description = "This is a MCP tools for connecting to Qmed Copilot askCPG feature, where it enable your LLM to get the medical knowledge from Malaysia Clinical Practice Guideline."
 readme = "README.md"
